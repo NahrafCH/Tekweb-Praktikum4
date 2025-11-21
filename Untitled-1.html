@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Useless Facts</title>
+
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            background: #ff0000;
+            margin: 0;
+            padding: 1rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        #fact {
+            background: #f2c6c6;
+            border: 2px solid #8b5d5d;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px auto;
+            font-size: 18px;
+            font-style: italic;
+            max-width: 500px;
+        }
+
+        button {
+            padding: 10px 15px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background: #57bff0;
+            color: white;
+        }
+
+        button:hover {
+            background: #133a52;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="color: white;">Random Facts</h1>
+
+    <div id="fact">Klik untuk fakta lainnya</div>
+
+    <button onclick="getFact()">Click for random fact</button>
+
+    <script>
+        function getFact() {
+            const facts = [
+                "Saya berkuliah di Universitas Ahmad Dahlan.",
+                "Saya suka bermain game.",
+                "Saya hobi fotografi.",
+                "Saya asli Jogja.",
+                "Cah Westprog.",
+                "Nama gw keren ( El-Zaki)."
+            ];
+
+            const randomIndex = Math.floor(Math.random() * facts.length);
+            document.getElementById("fact").textContent = facts[randomIndex];
+        }
+    </script>
+</body>
+</html>
